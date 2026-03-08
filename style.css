@@ -1,0 +1,231 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  overflow-x: hidden;
+  margin: 0;
+  min-height: 100vh;
+  padding-top: 1rem;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(resimler/maxresdefault.jpg);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: fixed;
+  background-position: center;
+  background-size: cover;
+}
+/* header start */
+header {
+  background-color: rgb(244, 235, 63);
+  display: flex;
+  justify-content: space-between;
+  padding: 1% 3%;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  margin-left: 16rem;
+  margin-right: 2rem;
+  border: 0.2rem solid black;
+  border-radius: 5rem;
+  z-index: 2;
+  position: sticky;
+  top: 0;
+}
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.logo i {
+  font-size: 6rem;
+}
+.logo .ngtb {
+  margin-top: 0.3rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+header .mainlinks {
+  display: flex;
+  align-items: center;
+  column-gap: 2rem;
+}
+header .mainlinks a {
+  text-decoration: none;
+}
+/*header end*/
+/* aside start*/
+.leftside {
+  width: 14rem;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: rgba(246, 96, 20, 0.9);
+  z-index: 2;
+  
+  animation: leftside 1s ease-in-out ;
+}
+@keyframes leftside{
+  0%{
+    
+    transform: translateX(-14rem);
+  }
+  100%{
+    transform: translateX(0);
+
+  }
+}
+
+.leftside .commentsection {
+  border-bottom: 0.2rem solid black;
+  padding-bottom: 0.8rem;
+  padding-left: 0.2rem;
+  padding-right: 0.2rem;
+}
+.leftside .kanyewest {
+  border-top: 0.4rem solid black;
+}
+.leftside h2 {
+  font-weight: bold;
+  text-align: center;
+  color: rgb(21, 10, 235);
+  margin-top: 0.8rem;
+  margin-bottom: 0.8rem;
+  margin-right: 1rem;
+  margin-left: 1rem;
+  box-shadow: 0 0 1rem black;
+  background-color: rgb(8, 222, 76);
+}
+.leftside div .comentername {
+  display: flex;
+  justify-content: center;
+  color: rgb(109, 15, 172);
+}
+
+.leftside div p {
+  font-size: 1.2rem;
+  margin-top: 0.8rem;
+}
+.leftside div img {
+  margin-left: 5.5rem;
+  margin-top: 1rem;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 100%;
+}
+/*asideend*/
+/*sectionstart*/
+section {
+  margin-left: 20rem;
+  margin-right: 2rem;
+  margin-top: 3rem;
+}
+section h1 {
+  display: flex;
+  justify-content: center;
+  color: rgb(242, 255, 0);
+  background-color: purple;
+  padding: 1rem;
+  background-size: auto;
+  margin: 0 20rem 1rem 20rem;
+  border: 0.3rem dashed green;
+}
+.videosection {
+  height: 25rem;
+  width: 20rem;
+  text-decoration: none;
+}
+.videoimage {
+  width: 20rem;
+  height: 18rem;
+  border: 1px solid wheat;
+  transition: 0.3s ease-out;
+}
+.videoimage:hover{
+  transform: scale(1.1);
+}
+.videosection p {
+  margin-top: 0.8rem;
+  font-size: medium;
+  color: antiquewhite;
+}
+.newssection {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  row-gap: 4rem;
+}
+/* section end*/
+/*article start*/
+article{
+  
+  margin-top: 10rem;
+}
+article h1{
+
+  margin-left: 20rem;
+  width: 30rem;
+  padding: 0.8rem;
+  display: flex;
+  justify-content: center;
+  background-color: burlywood;
+}
+article iframe{
+  margin-top: 2rem;
+  margin-left: 20rem;
+  width: calc(100% - 22rem);
+  height: 30rem;
+}
+
+/*article end*/
+/*footer start*/
+.footerr{
+ margin-left: 14rem;
+ height: 4rem;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ font-size: medium;
+ margin-top: 10rem;
+ background-color: gray;
+}
+/*footer end */
+/*kore kara responsivu no hajimari da*/
+@media
+ (max-width : 755px) and (min-width:560px){
+  section h1{
+    margin: 0 10rem 1rem 10rem;
+  }
+ }
+ @media
+ (max-width:559.8px) and (min-width:502px){
+  section h1{
+    margin: 0 5rem 1rem 5rem;
+  }
+}
+  @media 
+  (max-width:501px){
+    section h1{
+    margin: 0 2rem 1rem 2rem;
+    }
+    .mainlinks{
+      visibility: hidden;
+    }
+    .leftside{
+      width: 8rem;
+      height: 100%;
+    }
+    .leftside div img{
+      margin-left: 2rem;
+    }
+    .footerr{
+      margin-left: 8rem;
+      width: calc(100% - 8rem);
+    }
+
+  }
